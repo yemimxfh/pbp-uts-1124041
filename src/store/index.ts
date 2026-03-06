@@ -1,9 +1,9 @@
 import { configureStore } from '@reduxjs/toolkit';
-import menuReducer from './menuSlice';
+import bukuReducer from './bukuSlice';
 
 export const store = configureStore({
   reducer: {
-    menu: menuReducer, // Nama 'menu' ini bakal dipanggil di useSelector
+    buku: bukuReducer, 
   },
 });
 

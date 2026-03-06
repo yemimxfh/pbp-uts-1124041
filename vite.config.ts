@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://kuis1-pbp.hansyulian.space',
+        target: 'https://uts-pbp-0sipdzol.hansyulian.space/',
         changeOrigin: true,
         secure: false,
       }
